@@ -1,0 +1,53 @@
+aura/
+├── aura.rb
+|___error/
+    ├── error.rb
+    ├── collector.rb
+    ├── formatter.rb
+    ├── overlay.rb
+    ├── middleware.rb
+    └── error_page.rb
+├── assets/
+│   ├── assets.rb
+│   ├── css.rb
+│   ├── script.rb
+│   └── favicon.rb
+├── core/
+│   ├── events/
+│   │   ├── events.rb
+│   │   └── handler.rb
+│   ├── loader/
+│   │   ├── component_loader.rb
+│   │   ├── include_loader.rb
+│   │   └── page_loader.rb
+│   ├── parser/
+│   │   ├── context.rb
+│   │   ├── parser.rb
+│   │   └── nodes/
+│   │       ├── document.rb
+│   │       ├── element.rb
+│   │       ├── node.rb
+│   │       └── text.rb
+│   └── renderer/
+│       ├── attribute_renderer.rb
+│       ├── html_renderer.rb
+│       └── renderer.rb
+│   
+│   └── state/
+│       ├── reactive.rb
+│       └── state.rb
+├── ui/
+│   ├── component.rb
+│   ├── include.rb
+│   ├── layout.rb
+│   └── slot.rb
+└── web/
+    ├── router/
+    │   ├── matcher.rb
+    │   ├── route.rb
+    │   └── router.rb
+    └── server/
+        ├── request.rb
+        ├── response.rb
+        └── server.rb
+

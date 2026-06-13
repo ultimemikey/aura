@@ -1,0 +1,145 @@
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: #0e0b1a;
+  color: #e8e8f0;
+  font-family: 'Inter', 'Segoe UI', system-ui, sans-serif;
+  min-height: 100vh;
+  padding: 48px 20px;
+}
+
+.container {
+  max-width: 720px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+h1 {
+  font-size: 32px;
+  font-weight: 800;
+  text-align: center;
+  color: #fff;
+  letter-spacing: -0.5px;
+  margin-bottom: 8px;
+}
+
+h2 {
+  font-size: 14px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: #7c6fa0;
+  margin-bottom: 16px;
+}
+
+.card {
+  background: #16112a;
+  border: 1px solid #2a1f4a;
+  border-radius: 14px;
+  padding: 28px;
+}
+
+.card:hover {
+  border-color: #3d2d6a;
+  transition: border-color 0.2s;
+}
+
+p {
+  font-size: 15px;
+  color: #a090c0;
+  line-height: 1.6;
+  margin-bottom: 16px;
+}
+
+input[type="text"] {
+  width: 100%;
+  background: #0e0b1a;
+  border: 1px solid #2a1f4a;
+  border-radius: 8px;
+  padding: 10px 14px;
+  color: #e8e8f0;
+  font-size: 14px;
+  outline: none;
+  margin-bottom: 12px;
+  transition: border-color 0.2s;
+}
+
+input[type="text"]:focus {
+  border-color: #7c3aed;
+}
+
+input[type="text"]::placeholder {
+  color: #3d3060;
+}
+
+button {
+  background: #7c3aed;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 20px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s, transform 0.1s;
+}
+
+button:hover {
+  background: #6d28d9;
+}
+
+button:active {
+  transform: scale(0.97);
+}
+
+.actions {
+  display: flex;
+  gap: 10px;
+  margin-top: 12px;
+}
+
+.actions button {
+  width: 42px;
+  height: 42px;
+  padding: 0;
+  font-size: 20px;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #1e1538;
+  border: 1px solid #2a1f4a;
+  color: #e8e8f0;
+}
+
+.actions button:hover {
+  background: #7c3aed;
+  border-color: #7c3aed;
+}
+
+ul {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+li {
+  background: #0e0b1a;
+  border: 1px solid #2a1f4a;
+  border-radius: 8px;
+  padding: 10px 16px;
+  font-size: 14px;
+  color: #c0b0e0;
+}
+
+li::before {
+  content: "▸ ";
+  color: #7c3aed;
+}

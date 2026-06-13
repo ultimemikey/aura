@@ -1,0 +1,18 @@
+
+action = ARGV[0]
+
+if action == "aura"
+  puts "⚡ Starting Ruby with Aura Application Server..."
+  puts "👉 Open http://localhost:3000"
+  
+  begin
+    require 'rackup'
+    Rackup::Server.start(config: File.expand_path('config.ru', __dir__), Port: 3000, Host: '0.0.0.0')
+  rescue LoadError
+    require 'rack'
+    Rack::Server.start(config: File.expand_path('config.ru', __dir__), Port: 3000, Host: '0.0.0.0')
+  end
+else
+  puts "Aura Command Line Interface"
+  puts "Usage: ruby run aura"
+end

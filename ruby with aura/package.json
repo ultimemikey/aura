@@ -1,0 +1,12 @@
+{
+  "name": "ruby-with-aura",
+  "version": "1.0.0",
+  "description": "new ruby web framework",
+  "license": "ISC",
+  "author": "mike studio",
+  "type": "commonjs",
+  "main": "index.rb",
+  "scripts": {
+    "test": "ruby run aura"
+  }
+}
